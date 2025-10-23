@@ -59,8 +59,7 @@ Yuri Silva (Professora da matéria de projeto de software do curso de desenvolvi
 | Criação da documentação | 16/10/2025 |
 | Criação do modelo da Tap e preenchimento de informações | 16/10/2025 |
 | Finalização e aprovação da Tap | 23/10/2025 |
-| Criação do projects | 23/10/2025 |
-| Criação de issues/milestones | 23/10/2025 |
+| Criação do projects e de issues/milestones | 23/10/2025 |
 | Criação do HTML/markdown | 30/10/2025 |
 | Deploy do GitHub pages | 30/10/2025 |
 
